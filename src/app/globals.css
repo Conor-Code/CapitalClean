@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
+@theme {
+  --color-charcoal: #161618;
+  --color-charcoal-light: #1f1f23;
+  --color-charcoal-lighter: #2a2a30;
+  --color-steel: #3a3a42;
+  --color-ash: #9b9ba3;
+  --color-bone: #f4f4f2;
+  --color-safety: #ffd500;
+  --color-safety-dark: #e6c000;
+
+  --font-display: var(--font-archivo);
+  --font-body: var(--font-barlow);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: var(--color-charcoal);
+  --foreground: var(--color-bone);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  body {
+    background-color: var(--color-charcoal);
+    color: var(--color-bone);
+    font-family: var(--font-body), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), system-ui, sans-serif;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: var(--color-safety);
+    color: var(--color-charcoal);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Offset anchor scrolling for the sticky header */
+html {
+  scroll-padding-top: 5rem;
 }
