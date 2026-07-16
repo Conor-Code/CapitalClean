@@ -4,12 +4,12 @@ import type { ReactNode } from "react";
 type Variant = "primary" | "secondary";
 
 const BASE =
-  "inline-flex items-center justify-center rounded-sm px-6 py-3 text-sm font-bold uppercase tracking-wide transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal focus-visible:ring-safety";
+  "inline-flex items-center justify-center rounded-sm px-6 py-3 text-sm font-bold uppercase tracking-wide transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-navy focus-visible:ring-accent";
 
 const VARIANTS: Record<Variant, string> = {
-  primary: "bg-safety text-charcoal hover:bg-safety-dark",
+  primary: "bg-accent text-white hover:bg-accent-dark",
   secondary:
-    "border border-steel bg-transparent text-bone hover:border-safety hover:text-safety",
+    "border border-steel bg-transparent text-bone hover:border-accent hover:text-accent",
 };
 
 export function Button({

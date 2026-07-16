@@ -11,44 +11,48 @@ export function Hero({
   highlight,
   subtitle,
   actions,
+  image,
   size = "lg",
   children,
 }: {
   eyebrow?: string;
   title: string;
-  /** Optional trailing phrase rendered in the safety accent colour. */
   highlight?: string;
-  subtitle?: string;
+  subtitle?: ReactNode;
   actions?: HeroAction[];
+  image?: ReactNode;
   size?: "lg" | "sm";
   children?: ReactNode;
 }) {
   const padding = size === "lg" ? "py-24 sm:py-32 lg:py-40" : "py-16 sm:py-20";
 
   return (
-    <div className="relative overflow-hidden border-b border-steel/60 bg-charcoal">
+    <div className="relative overflow-hidden border-b border-steel/60 bg-navy">
       {/* Industrial diagonal hazard accent */}
       <div
         aria-hidden
         className="pointer-events-none absolute inset-0 opacity-[0.04]"
         style={{
           backgroundImage:
-            "repeating-linear-gradient(45deg, var(--color-safety) 0, var(--color-safety) 2px, transparent 2px, transparent 22px)",
+            "repeating-linear-gradient(45deg, var(--color-accent) 0, var(--color-accent) 2px, transparent 2px, transparent 22px)",
         }}
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-safety/10 blur-3xl"
+        className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-accent/10 blur-3xl"
       />
       <Container className={`relative ${padding}`}>
-        <div className="max-w-3xl">
+        <div className="grid items-center gap-16 lg:grid-cols-2">
+
+          {/* Left column */}
+          <div className="max-w-3xl">
           {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
           <h1 className="mt-5 text-4xl font-black uppercase leading-[1.05] tracking-tight text-bone sm:text-5xl lg:text-6xl">
             {title}
-            {highlight ? <span className="text-safety"> {highlight}</span> : null}
+            {highlight ? <span className="text-accent"> {highlight}</span> : null}
           </h1>
           {subtitle ? (
-            <p className="mt-6 max-w-2xl text-lg text-ash sm:text-xl">
+            <p className="mt-6 max-w-2xl text-lg text-black sm:text-xl">
               {subtitle}
             </p>
           ) : null}
@@ -66,6 +70,14 @@ export function Hero({
             </div>
           ) : null}
           {children}
+          </div>
+            {image ? (
+            <div className="flex justify-center lg:justify-end">
+              <div className="overflow-hidden rounded-xl shadow-2xl">
+                {image}
+              </div>
+            </div>
+            ) : null}
         </div>
       </Container>
     </div>

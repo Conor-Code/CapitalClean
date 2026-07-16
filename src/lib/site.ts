@@ -8,13 +8,21 @@ export const NAV_LINKS = [
 
 export const BUSINESS = {
   name: "CapitalClean",
-  phone: "0203 123 4567",
+  phone: "083 876 6955",
   phoneHref: "tel:+442031234567",
-  email: "hello@capitalclean.co.uk",
+  email: "info@capitalclean.ie",
   emailHref: "mailto:hello@capitalclean.co.uk",
-  hours: "Mon–Fri, 6:00am – 6:00pm",
-  addressLines: ["Unit 12, Crossway Industrial Estate", "London, E16 2AB"],
+  hours: "Mon–Fri, Call 6:00am – 6:00pm",
+  addressLines: ["Lusk, Dublin"],
   tagline: "Scheduled commercial cleaning that shows up.",
+} as const;
+
+export const HERO = {
+  eyebrow: "",
+  title: "Industrial grade cleaning.",
+  highlight: "On a schedule you can rely on.",
+  image: "/images/Capital_Clean_Logo_Shifted.png",
+  imageAlt: "Industrial warehouse being professionally cleaned",
 } as const;
 
 export type Service = {
@@ -34,14 +42,14 @@ export const SERVICES: Service[] = [
     short:
       "Industrial scrubbing, sweeping and degreasing for warehouse and production floors.",
     description:
-      "Warehouse floors take a beating from forklifts, pallets and foot traffic. We use ride-on and walk-behind scrubber-dryers to lift ground-in dirt, tyre marks and grease, leaving safe, slip-resistant surfaces. Line markings and loading bays are kept clear so your operation stays compliant and productive.",
+      "Warehouse floors take a beating from forklifts, pallets and foot traffic. We use industrial grade scrubber-dryers to lift ground-in dirt, tyre marks and grease, leaving safe, slip-resistant surfaces. Line markings and loading bays are kept clear so your operation stays compliant and productive.",
     features: [
       "Mechanical scrubbing & drying",
       "Degreasing of production areas",
       "Tyre-mark and scuff removal",
       "Loading bay and aisle upkeep",
     ],
-    image: "https://picsum.photos/seed/capitalclean-floor/800/600",
+    image: "/images/pexels-floorcleaning.jpg",
     imageAlt:
       "Placeholder image of a clean polished concrete warehouse floor with marked aisles",
   },
@@ -49,16 +57,16 @@ export const SERVICES: Service[] = [
     slug: "window-cleaning",
     title: "Window Cleaning",
     short:
-      "Interior and exterior glazing, including high-level and roller-shutter glass.",
+      "Interior and exterior cleaning, with pure water, for a streak-free finish.",
     description:
-      "Clean glazing improves natural light, first impressions and workplace morale. We clean internal partitions, office glass and external windows up to height using pure-water pole systems, with cherry-picker access arranged where needed. Frames, sills and entrance glass are included on every visit.",
+      "Clean windows improve natural light, first impressions and workplace morale. We clean internal partitions, office glass and external windows up to height using pure-water pole systems, with cherry-picker access arranged where needed. Frames, sills and entrance glass are included on every visit.",
     features: [
       "Interior & exterior glazing",
       "Pure-water pole reach-and-wash",
       "High-level access on request",
       "Frames, sills and entrance doors",
     ],
-    image: "https://picsum.photos/seed/capitalclean-window/800/600",
+    image: "/images/pexels-windowcleaning.jpg",
     imageAlt:
       "Placeholder image of a cleaner washing large commercial windows on an industrial unit",
   },
@@ -68,14 +76,14 @@ export const SERVICES: Service[] = [
     short:
       "Grass cutting, strimming and tidy-ups to keep your site frontage sharp.",
     description:
-      "The outside of your unit is the first thing clients and staff see. Our grounds service covers grass cutting, edge strimming, weed control and litter clearance across car parks, verges and perimeters. Seasonal visits are scheduled so kerb appeal stays consistent all year round.",
+      "The outside of your unit is the first thing clients and staff see. Our grounds service covers grass cutting, edge strimming, weed control and litter clearance across car parks, verges and perimeters. Seasonal visits are scheduled so your site stays consistent all year round.",
     features: [
       "Grass cutting & lawn upkeep",
       "Edge and verge strimming",
       "Weed control & litter clearance",
       "Car park and perimeter tidying",
     ],
-    image: "https://picsum.photos/seed/capitalclean-grounds/800/600",
+    image: "/images/pexels-groundscleaning.jpg",
     imageAlt:
       "Placeholder image of freshly cut grass and tidy grounds outside a commercial warehouse",
   },
@@ -84,7 +92,7 @@ export const SERVICES: Service[] = [
 export const VALUES = [
   {
     title: "Reliability",
-    body: "We commit to a schedule and we keep it. The same van, the same faces, every visit — no chasing, no no-shows.",
+    body: "We commit to a schedule and we keep it. The same van, the same faces, every visit.",
   },
   {
     title: "Professionalism",
@@ -92,25 +100,25 @@ export const VALUES = [
   },
   {
     title: "Accountability",
-    body: "Clear scopes of work and a direct line to the people doing the job. If something's not right, you talk to us, not a call centre.",
+    body: "Clear scopes of work and a direct line to the people doing the job. If something's not right, you talk to us.",
   },
 ];
 
 export const STEPS = [
   {
     title: "Site walkthrough",
-    body: "We visit your warehouse, understand your operation and agree exactly what needs cleaning and how often.",
+    body: "We visit your warehouse, understand your operation and agree on exactly what need you need and how often.",
   },
   {
     title: "Fixed schedule",
-    body: "You get a recurring visit plan — weekly, fortnightly or monthly — at a fixed contract price with no surprises.",
+    body: "You get a recurring visit plan. Weekly, fortnightly or monthly at a fixed contract price with no surprises.",
   },
   {
-    title: "We just turn up",
-    body: "Our two-person team arrives in the van on the agreed days and works through the scope, every single time.",
+    title: "Premium service",
+    body: "Our team arrives on the agreed days and works through the site, every single time.",
   },
   {
     title: "Ongoing check-ins",
-    body: "We review the contract with you regularly and flex the schedule as your site and seasons change.",
+    body: "We communicate with you regularly and can flex the schedule as your site and seasons change.",
   },
 ];

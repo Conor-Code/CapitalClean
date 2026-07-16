@@ -8,10 +8,9 @@ export function Logo({ className }: { className?: string }) {
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <rect x="0" y="4" width="24" height="24" rx="3" fill="var(--color-safety)" />
       <path
         d="M7 16.5 11 20.5 17.5 11.5"
-        stroke="var(--color-charcoal)"
+        stroke="#ffffff"
         strokeWidth="2.5"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -25,7 +24,7 @@ export function Logo({ className }: { className?: string }) {
         letterSpacing="-0.5"
       >
         <tspan fill="var(--color-bone)">Capital</tspan>
-        <tspan fill="var(--color-safety)">Clean</tspan>
+        <tspan fill="var(--color-accent)">Clean</tspan>
       </text>
     </svg>
   );

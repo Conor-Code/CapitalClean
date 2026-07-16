@@ -1,27 +1,28 @@
 @import "tailwindcss";
 
 @theme {
-  --color-charcoal: #161618;
-  --color-charcoal-light: #1f1f23;
-  --color-charcoal-lighter: #2a2a30;
-  --color-steel: #3a3a42;
-  --color-ash: #9b9ba3;
-  --color-bone: #f4f4f2;
-  --color-safety: #ffd500;
-  --color-safety-dark: #e6c000;
+  --color-navy: #ffffff;         /* deep slate navy — base background */
+  --color-navy-light: #003c6c;   /* subtle raised surfaces */
+  --color-navy-panel: #1b2f4a;   /* cards / panels */
+  --color-steel: #3a5170;        /* borders, dividers, muted UI */
+  --color-ash: #93a6c4;          /* secondary text */
+  --color-bone: #0e1a2b; 
+  --color-black: #000000;        /* primary text — softened off-white */
+  --color-accent: #003c6c;       /* muted, professional blue */
+  --color-accent-dark: #003c6c;  /* hover / pressed states */
 
   --font-display: var(--font-archivo);
   --font-body: var(--font-barlow);
 }
 
 :root {
-  --background: var(--color-charcoal);
+  --background: var(--color-navy);
   --foreground: var(--color-bone);
 }
 
 @layer base {
   body {
-    background-color: var(--color-charcoal);
+    background-color: var(--color-navy);
     color: var(--color-bone);
     font-family: var(--font-body), system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
@@ -36,8 +37,8 @@
   }
 
   ::selection {
-    background-color: var(--color-safety);
-    color: var(--color-charcoal);
+    background-color: var(--color-accent);
+    color: #ffffff;
   }
 }
 

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Hero } from "@/components/Hero";
 import { Section } from "@/components/Section";
 import { ContactForm } from "@/components/ContactForm";
-import { MapPlaceholder } from "@/components/MapPlaceholder";
+import { MapEmbed } from "@/components/MapPlaceholder";
 import { BUSINESS } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -32,11 +32,11 @@ export default function ContactPage() {
         eyebrow="Get In Touch"
         title="Let's build your"
         highlight="cleaning contract."
-        subtitle="Tell us about your warehouse and what you need keeping on top of. We'll come out for a free walkthrough and put together a fixed-price schedule — no obligation."
+        subtitle="Tell us about your site and what you need. We'll come out for a free walkthrough and put together a fixed-price schedule."
         size="sm"
       />
 
-      <Section tone="darker" aria-labelledby="contact-heading">
+      <Section tone="dark" aria-labelledby="contact-heading">
         <h2 id="contact-heading" className="sr-only">
           Contact details and enquiry form
         </h2>
@@ -49,14 +49,14 @@ export default function ContactPage() {
             <dl className="mt-6 space-y-5">
               {DETAILS.map((item) => (
                 <div key={item.label}>
-                  <dt className="text-xs font-bold uppercase tracking-widest text-safety">
+                  <dt className="text-xs font-bold uppercase tracking-widest text-accent">
                     {item.label}
                   </dt>
                   <dd className="mt-1 text-bone">
                     {item.href ? (
                       <a
                         href={item.href}
-                        className="transition-colors hover:text-safety"
+                        className="transition-colors hover:text-accent"
                       >
                         {item.value}
                       </a>
@@ -69,17 +69,17 @@ export default function ContactPage() {
             </dl>
 
             <div className="mt-8">
-              <MapPlaceholder label="Map showing the CapitalClean depot location" />
+              <MapEmbed label="Map showing the CapitalClean depot location" />
             </div>
           </div>
 
           {/* Form */}
           <div className="lg:col-span-3">
-            <div className="rounded-md border border-steel/60 bg-charcoal-light p-6 sm:p-8">
-              <h3 className="text-2xl font-extrabold uppercase tracking-tight text-bone">
+            <div className="rounded-md border border-steel/60 bg-navy-light p-6 sm:p-8">
+              <h3 className="text-2xl font-extrabold uppercase tracking-tight text-white">
                 Send us a message
               </h3>
-              <p className="mt-2 text-sm text-ash">
+              <p className="mt-2 text-sm text-white">
                 Fill in the form and we&apos;ll be in touch within one working
                 day.
               </p>

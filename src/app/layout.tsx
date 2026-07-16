@@ -16,7 +16,7 @@ const barlow = Barlow({
   weight: ["400", "500", "600", "700"],
 });
 
-const siteUrl = "https://www.capitalclean.co.uk";
+const siteUrl = "https://www.capitalclean.ie";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     description:
       "Scheduled, contract-based commercial warehouse cleaning and grounds maintenance you can rely on.",
     url: siteUrl,
-    locale: "en_GB",
+    locale: "Ireland",
   },
   twitter: {
     card: "summary_large_image",
@@ -61,7 +61,7 @@ export default function RootLayout({
       lang="en-GB"
       className={`${archivo.variable} ${barlow.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col bg-charcoal text-bone">
+      <body className="min-h-full flex flex-col bg-navy text-bone">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

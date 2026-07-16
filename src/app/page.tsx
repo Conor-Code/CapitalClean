@@ -3,12 +3,13 @@ import { Hero } from "@/components/Hero";
 import { Section, SectionHeading } from "@/components/Section";
 import { ServiceCard } from "@/components/ServiceCard";
 import { CTASection } from "@/components/CTASection";
-import { SERVICES, STEPS, VALUES } from "@/lib/site";
+import { HERO, SERVICES, STEPS, VALUES } from "@/lib/site";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Commercial Warehouse Cleaning on a Schedule",
   description:
-    "CapitalClean keeps commercial warehouses spotless with scheduled contract visits — floor cleaning, window cleaning and grounds maintenance from a reliable two-person team.",
+    "CapitalClean keeps commercial warehouses spotless with scheduled contract visits — floor cleaning, window cleaning and grounds maintenance from a reliable team.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "CapitalClean — Commercial Warehouse Cleaning on a Schedule",
@@ -20,34 +21,53 @@ export const metadata: Metadata = {
 
 const STATS = [
   { value: "100%", label: "Contracted, scheduled visits" },
-  { value: "2", label: "Dedicated team members, every visit" },
-  { value: "6am", label: "Early starts around your operation" },
-  { value: "0", label: "No-shows or surprise invoices" },
+  { value: "2+", label: "Team members, every visit" },
+  { value: "6am / 6pm", label: "Early starts or late nights around your operation" },
 ];
 
 export default function HomePage() {
   return (
     <>
       <Hero
-        eyebrow="Commercial Warehouse Cleaning"
-        title="Industrial-grade cleaning,"
-        highlight="on a schedule you can rely on."
-        subtitle="CapitalClean is a dedicated two-person team keeping commercial warehouses, units and yards spotless through scheduled contract visits — floors, windows and grounds, handled."
-        actions={[
-          { href: "/contact", label: "Request a quote" },
-          { href: "/services", label: "View services", variant: "secondary" },
-        ]}
-      />
+      eyebrow={HERO.eyebrow}
+      title={HERO.title}
+      highlight={HERO.highlight}
+      subtitle={
+        <>
+          We work closely with businesses of all sizes to deliver cleaning
+          solutions tailored to their specific needs. From warehouses and
+          logistics hubs to office units, retail spaces, and healthcare
+          facilities, we adapt our approach to suit each site.{" "}
+          <span className="text-black font-semibold">
+            Floors, windows and grounds, handled.
+          </span>
+        </>
+      }
+      image={
+        <Image
+          src={HERO.image}
+          alt={HERO.imageAlt}
+          width={700}
+          height={700}
+          priority
+          className="rounded-xl object-cover"
+        />
+      }
+      actions={[
+        { href: "/contact", label: "Request a quote" },
+        { href: "/services", label: "View services", variant: "secondary" },
+      ]}
+    />
 
       {/* Stats band */}
-      <section className="border-b border-steel/60 bg-charcoal-light">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-px px-4 sm:px-6 lg:grid-cols-4 lg:px-8">
+      <section className="border-b border-steel/60 bg-navy-light">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-px px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
           {STATS.map((stat) => (
             <div key={stat.label} className="px-2 py-8 text-center sm:py-10">
-              <p className="text-3xl font-black text-safety sm:text-4xl">
+              <p className="text-3xl font-black text-white sm:text-4xl">
                 {stat.value}
               </p>
-              <p className="mt-2 text-xs font-semibold uppercase tracking-wider text-ash sm:text-sm">
+              <p className="mt-2 text-xs font-semibold uppercase tracking-wider text-white sm:text-sm">
                 {stat.label}
               </p>
             </div>
@@ -60,8 +80,8 @@ export default function HomePage() {
         <SectionHeading
           id="services-heading"
           eyebrow="What we do"
-          title="Three services, one dependable van"
-          intro="We focus on the cleaning and upkeep that keeps an industrial site running — and we do it on a fixed, recurring schedule."
+          title="Three services."
+          intro="Whether it’s audit compliance, preventative maintenance, or routine exterior cleaning, Capital Clean is trusted across Dublin’s commercial sector to keep workplaces clean, safe, and up to standard."
         />
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((service) => (
@@ -71,26 +91,27 @@ export default function HomePage() {
       </Section>
 
       {/* How it works */}
-      <Section tone="darker" aria-labelledby="how-heading">
+      <Section aria-labelledby="how-heading">
         <SectionHeading
           id="how-heading"
           eyebrow="How it works"
-          title="Scheduled contract visits, not one-off call-outs"
-          intro="We're built around recurring contracts. You agree a scope and a schedule once, then we handle the rest — week in, week out."
+          title="Scheduled contract visits."
+          intro="We're built around recurring contracts. You agree a scope and a schedule, then we handle the rest."
         />
         <ol className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {STEPS.map((step, index) => (
             <li
               key={step.title}
-              className="relative rounded-md border border-steel/60 bg-charcoal p-6"
+              className="relative rounded-md border border-steel/60 p-6"
+              style={{ backgroundColor: '#003c6c' }}
             >
-              <span className="text-5xl font-black text-safety/30">
-                {String(index + 1).padStart(2, "0")}
+              <span className="text-5xl font-black text-white/80">
+                {String(index + 1)}
               </span>
-              <h3 className="mt-3 text-lg font-bold uppercase tracking-tight text-bone">
+              <h3 className="mt-3 text-xl font-bold uppercase tracking-tight text-white">
                 {step.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-ash">
+              <p className="mt-2 text-m leading-relaxed text-white">
                 {step.body}
               </p>
             </li>
@@ -105,27 +126,28 @@ export default function HomePage() {
             <SectionHeading
               id="why-heading"
               eyebrow="Why CapitalClean"
-              title="A small team that takes it personally"
-              intro="When you hire us, you get the same two people every visit — not a rotating roster of subcontractors. That's how standards stay high and nothing slips."
+              title="A team that takes it personally."
+              intro="CapitalClean is built on an outstanding reputaition for treating each job with respect and striving for perfection each time."
             />
           </div>
           <ul className="space-y-6">
             {VALUES.map((value) => (
               <li
                 key={value.title}
-                className="flex gap-4 rounded-md border border-steel/60 bg-charcoal-light p-6"
+                className="flex gap-4 rounded-md border border-steel/60 p-6"
+                style={{ backgroundColor: '#003c6c' }}
               >
                 <span
                   aria-hidden
-                  className="mt-1 flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-sm bg-safety font-black text-charcoal"
+                  className="mt-1 flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-sm bg-accent font-black text-white"
                 >
                   ✓
                 </span>
                 <div>
-                  <h3 className="text-lg font-bold uppercase tracking-tight text-bone">
+                  <h3 className="text-lg font-bold uppercase tracking-tight text-white">
                     {value.title}
                   </h3>
-                  <p className="mt-1 text-sm leading-relaxed text-ash">
+                  <p className="mt-1 text-sm leading-relaxed text-white">
                     {value.body}
                   </p>
                 </div>

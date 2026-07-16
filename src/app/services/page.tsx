@@ -26,7 +26,7 @@ export default function ServicesPage() {
         eyebrow="Our Services"
         title="Everything your site needs,"
         highlight="on one contract."
-        subtitle="From the production floor to the front verge, we cover the cleaning and upkeep that keeps a commercial warehouse safe, compliant and presentable."
+        subtitle="From the production floor to the site grounds, we cover the cleaning and upkeep that keeps a commercial warehouse safe, compliant and presentable."
         size="sm"
         actions={[{ href: "/contact", label: "Request a quote" }]}
       />
@@ -35,7 +35,7 @@ export default function ServicesPage() {
         <Section
           key={service.slug}
           id={service.slug}
-          tone={index % 2 === 0 ? "dark" : "darker"}
+          tone="dark"
           aria-labelledby={`${service.slug}-heading`}
         >
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16">
@@ -43,21 +43,21 @@ export default function ServicesPage() {
               <Eyebrow>{`0${index + 1}`}</Eyebrow>
               <h2
                 id={`${service.slug}-heading`}
-                className="mt-4 text-3xl font-extrabold uppercase tracking-tight text-bone sm:text-4xl"
+                className="mt-4 text-3xl font-extrabold uppercase tracking-tight text-black sm:text-4xl"
               >
                 {service.title}
               </h2>
-              <p className="mt-5 text-lg text-ash">{service.description}</p>
+              <p className="mt-5 text-lg text-black">{service.description}</p>
               <ul className="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {service.features.map((feature) => (
                   <li key={feature} className="flex items-start gap-3">
                     <span
                       aria-hidden
-                      className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-sm bg-safety text-xs font-black text-charcoal"
+                      className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-sm bg-accent text-xs font-black text-white"
                     >
                       ✓
                     </span>
-                    <span className="text-sm font-medium text-bone">
+                    <span className="text-sm font-medium text-black">
                       {feature}
                     </span>
                   </li>

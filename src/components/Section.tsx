@@ -11,9 +11,9 @@ type SectionProps = {
 };
 
 const TONES: Record<NonNullable<SectionProps["tone"]>, string> = {
-  dark: "bg-charcoal",
-  darker: "bg-charcoal-light",
-  panel: "bg-charcoal-lighter",
+  dark: "bg-navy",
+  darker: "bg-navy-light",
+  panel: "bg-navy-panel",
 };
 
 export function Section({
@@ -36,8 +36,8 @@ export function Section({
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <span className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-safety">
-      <span aria-hidden className="h-px w-6 bg-safety" />
+    <span className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-accent">
+      <span aria-hidden className="h-px w-6 bg-accent" />
       {children}
     </span>
   );
@@ -61,11 +61,11 @@ export function SectionHeading({
       {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
       <h2
         id={id}
-        className="mt-4 text-3xl font-extrabold uppercase tracking-tight text-bone sm:text-4xl"
+        className="mt-4 text-3xl font-extrabold uppercase tracking-tight text-black sm:text-4xl"
       >
         {title}
       </h2>
-      {intro ? <p className="mt-4 text-lg text-ash">{intro}</p> : null}
+      {intro ? <p className="mt-4 text-lg text-black">{intro}</p> : null}
     </div>
   );
 }

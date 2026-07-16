@@ -4,40 +4,56 @@ import { useState } from "react";
 import { SERVICES } from "@/lib/site";
 
 const inputClass =
-  "mt-2 block w-full rounded-sm border border-steel bg-charcoal px-4 py-3 text-bone placeholder-ash/60 focus:border-safety focus:outline-none focus:ring-1 focus:ring-safety";
+  "mt-2 block w-full rounded-sm border border-steel bg-navy px-4 py-3 text-black placeholder-black/60 focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent";
 const labelClass =
-  "block text-sm font-semibold uppercase tracking-wide text-bone";
+  "block text-sm font-semibold uppercase tracking-wide text-white";
 
 export function ContactForm() {
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
 
-  // Placeholder only — no backend submission wired up yet.
-  function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
+  async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setSubmitted(true);
+    setStatus("submitting");
+
+    const formData = new FormData(event.currentTarget);
+    formData.append("access_key", process.env.NEXT_PUBLIC_WEB3FORMS_KEY as string);
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData,
+      });
+      const result = await response.json();
+
+      if (result.success) {
+        setStatus("success");
+      } else {
+        setStatus("error");
+      }
+    } catch {
+      setStatus("error");
+    }
   }
 
-  if (submitted) {
+  if (status === "success") {
     return (
       <div
         role="status"
-        className="rounded-md border border-safety/60 bg-charcoal p-8 text-center"
+        className="rounded-md border border-accent/60 bg-navy p-8 text-center"
       >
-        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-safety text-2xl font-black text-charcoal">
+        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent text-2xl font-black text-white">
           ✓
         </div>
-        <h3 className="mt-4 text-xl font-bold uppercase tracking-tight text-bone">
-          Thanks — that&apos;s a demo submission
+        <h3 className="mt-4 text-xl font-bold uppercase tracking-tight text-white">
+          Thanks — we&apos;ll be in touch
         </h3>
-        <p className="mt-2 text-sm text-ash">
-          This form is a placeholder and isn&apos;t connected to a mailbox yet.
-          In the meantime, call or email us directly and we&apos;ll get straight
-          back to you.
+        <p className="mt-2 text-sm text-white">
+          Your enquiry has been sent. We usually reply within one business day.
         </p>
         <button
           type="button"
-          onClick={() => setSubmitted(false)}
-          className="mt-6 text-sm font-bold uppercase tracking-wide text-safety hover:text-safety-dark"
+          onClick={() => setStatus("idle")}
+          className="mt-6 text-sm font-bold uppercase tracking-wide text-accent hover:text-accent-dark"
         >
           ← Back to the form
         </button>
@@ -71,7 +87,7 @@ export function ContactForm() {
             name="company"
             type="text"
             autoComplete="organization"
-            placeholder="Acme Logistics Ltd"
+            placeholder="CapitalClean"
             className={inputClass}
           />
         </div>
@@ -135,16 +151,22 @@ export function ContactForm() {
         />
       </div>
 
+      {/* Honeypot field for spam bots — keep hidden from real users */}
+      <input type="checkbox" name="botcheck" className="hidden" style={{ display: "none" }} />
+
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center rounded-sm bg-safety px-6 py-3 text-sm font-bold uppercase tracking-wide text-charcoal transition-colors hover:bg-safety-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-charcoal-light focus-visible:ring-safety sm:w-auto"
+        disabled={status === "submitting"}
+        className="inline-flex w-full items-center justify-center rounded-sm bg-accent px-6 py-3 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-navy hover:text-black focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-navy-light focus-visible:ring-accent disabled:opacity-60 sm:w-auto"
       >
-        Request a quote
+        {status === "submitting" ? "Sending…" : "Request a quote"}
       </button>
-      <p className="text-xs text-ash">
-        This is a demo form and does not yet send messages. Your details
-        won&apos;t be stored.
-      </p>
+
+      {status === "error" && (
+        <p className="text-sm text-red-400">
+          Something went wrong sending your message — please try again or email us directly.
+        </p>
+      )}
     </form>
   );
 }
