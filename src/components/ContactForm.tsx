@@ -44,7 +44,7 @@ export function ContactForm() {
         <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent text-2xl font-black text-white">
           ✓
         </div>
-        <h3 className="mt-4 text-xl font-bold uppercase tracking-tight text-white">
+        <h3 className="mt-4 text-xl font-bold uppercase tracking-tight text-navy-light">
           Thanks — we&apos;ll be in touch
         </h3>
         <p className="mt-2 text-sm text-white">
@@ -74,7 +74,7 @@ export function ContactForm() {
             type="text"
             autoComplete="name"
             required
-            placeholder="Jane Smith"
+            placeholder=""
             className={inputClass}
           />
         </div>
@@ -87,7 +87,7 @@ export function ContactForm() {
             name="company"
             type="text"
             autoComplete="organization"
-            placeholder="CapitalClean"
+            placeholder=""
             className={inputClass}
           />
         </div>
@@ -101,7 +101,7 @@ export function ContactForm() {
             type="email"
             autoComplete="email"
             required
-            placeholder="jane@acme.co.uk"
+            placeholder=""
             className={inputClass}
           />
         </div>
@@ -114,7 +114,7 @@ export function ContactForm() {
             name="phone"
             type="tel"
             autoComplete="tel"
-            placeholder="07700 900123"
+            placeholder=""
             className={inputClass}
           />
         </div>

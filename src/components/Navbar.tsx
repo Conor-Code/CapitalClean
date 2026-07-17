@@ -25,7 +25,7 @@ export function Navbar() {
           onClick={() => setOpen(false)}
         >
           <Logo className="h-8 w-auto" />
-          <span className="sr-only">{BUSINESS.name} home</span>
+          <span className="sr-only h-8 w-auto">{BUSINESS.name} home</span>
         </Link>
 
         {/* Desktop nav */}
@@ -86,7 +86,7 @@ export function Navbar() {
                 onClick={() => setOpen(false)}
                 className={`block rounded-sm px-3 py-3 text-base font-semibold uppercase tracking-wide transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
                   isActive(link.href)
-                    ? "bg-navy-light text-accent"
+                    ? "bg-navy-light text-white"
                     : "text-bone/80 hover:bg-navy-light hover:text-bone"
                 }`}
               >

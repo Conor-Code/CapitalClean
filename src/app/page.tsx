@@ -61,7 +61,7 @@ export default function HomePage() {
 
       {/* Stats band */}
       <section className="border-b border-steel/60 bg-navy-light">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-px px-4 sm:px-6 lg:grid-cols-3 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-px px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8">
           {STATS.map((stat) => (
             <div key={stat.label} className="px-2 py-8 text-center sm:py-10">
               <p className="text-3xl font-black text-white sm:text-4xl">
