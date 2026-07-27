@@ -25,7 +25,7 @@ export default function AboutPage() {
         eyebrow="About CapitalClean"
         title="Standards that never slip."
         highlight=""
-        subtitle="We started CapitalClean because commercial sites deserve a cleaning partner who knows their site and can deliver to a consistent standard everytime."
+        subtitle="We started CapitalClean because the logistics industry needs a partner who can keep their site at an aduit ready standard year round."
         size="sm"
       />
 
@@ -36,14 +36,19 @@ export default function AboutPage() {
             <SectionHeading
               id="story-heading"
               eyebrow=""
-              title="Built on showing up"
+              title="We keep things simple."
             />
             <div className="mt-6 space-y-4 text-black">
               <p>
-                We work closely with businesses of all sizes to deliver cleaning solutions tailored to their specific needs. 
-                From warehouses and logistics hubs to office units, retail spaces, and healthcare facilities, we adapt our approach to suit each site. 
-                Whether it’s audit compliance, preventative maintenance, or routine exterior cleaning, 
-                Capital Clean is trusted across Dublin’s commercial sector to keep workplaces clean, safe, and up to standard.
+                From recurring and adaptable plans to services as requested, we deliver curated solutions tailored to spaces of all sizes.
+              </p>
+              <ul className="space-y-2 list-disc list-inside">
+                <li>Warehouses and logistics hubs</li>
+                <li>Office units</li>
+                <li>Retail parks</li>
+              </ul>
+              <p>
+                Whether it's pre-audit preparation, year-round upkeep, or preventative maintenance, Capital Clean is trusted across Dublin's commercial sector to keep workplaces clean, safe, and up to standard.
               </p>
             </div>
           </div>

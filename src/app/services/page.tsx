@@ -25,8 +25,8 @@ export default function ServicesPage() {
       <Hero
         eyebrow="Our Services"
         title="Everything your site needs,"
-        highlight="on one contract."
-        subtitle="From the production floor to the site grounds, we cover the cleaning and upkeep that keeps a commercial warehouse safe, compliant and presentable."
+        highlight="in one contract."
+        subtitle="From the office windows to the warehouse floor, we cover the cleaning and upkeep that keeps your site safe, compliant and presentable."
         size="sm"
         actions={[{ href: "/contact", label: "Request a quote" }]}
       />

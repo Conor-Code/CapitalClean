@@ -12,8 +12,7 @@ export function Footer() {
           <div>
             <Logo className="h-8 w-auto" />
             <p className="mt-4 max-w-xs text-sm text-black">
-              {BUSINESS.tagline} Commercial cleaning and grounds
-              maintenance on your schedule.
+              {BUSINESS.tagline} delivering audit compliance, preventative maintenance, and commercial cleaning services.
             </p>
           </div>
 

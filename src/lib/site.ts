@@ -12,14 +12,14 @@ export const BUSINESS = {
   phoneHref: "tel:+442031234567",
   email: "info@capitalclean.ie",
   emailHref: "mailto:hello@capitalclean.co.uk",
-  hours: "Mon–Fri, Call 6:00am – 6:00pm",
+  hours: "Mon–Fri, Call 9:00am – 5:00pm",
   addressLines: ["Lusk, Dublin"],
-  tagline: "Scheduled commercial cleaning that shows up.",
+  tagline: "Logistic site specialists",
 } as const;
 
 export const HERO = {
   eyebrow: "",
-  title: "Industrial grade cleaning.",
+  title: "Industrial Care.",
   highlight: "On a schedule you can rely on.",
   image: "/images/Capital_Clean_Logo_Shifted.png",
   imageAlt: "Industrial warehouse being professionally cleaned",
@@ -38,16 +38,20 @@ export type Service = {
 export const SERVICES: Service[] = [
   {
     slug: "floor-cleaning",
-    title: "Floor Cleaning",
+    title: "Interiors",
     short:
       "Industrial scrubbing, sweeping and degreasing for warehouse and production floors.",
     description:
-      "Warehouse floors take a beating from forklifts, pallets and foot traffic. We use industrial grade scrubber-dryers to lift ground-in dirt, tyre marks and grease, leaving safe, slip-resistant surfaces. Line markings and loading bays are kept clear so your operation stays compliant and productive.",
+      "We provide complete floor cleaning using industrial scrubber-dryers, along with care for carpets and hard flooring. Floor markings and lines are kept defined and visable, while barriers are inspected and repaired as needed. From signage and general housekeeping to painting and surface sanitising, we handle every detail to keep your site compliant, presentable, and safe.",
     features: [
-      "Mechanical scrubbing & drying",
-      "Degreasing of production areas",
-      "Tyre-mark and scuff removal",
-      "Loading bay and aisle upkeep",
+      "Floor Cleaning",
+      "Carpets / Hard Carpets",
+      "Floor Markings and Lines",
+      "Barrier Repair",
+      "Signage",
+      "Housekeeping",
+      "Painting",
+      "Surface Sanitising",
     ],
     image: "/images/pexels-floorcleaning.jpg",
     imageAlt:
@@ -55,16 +59,20 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "window-cleaning",
-    title: "Window Cleaning",
+    title: "Exteriors",
     short:
       "Interior and exterior cleaning, with pure water, for a streak-free finish.",
     description:
       "Clean windows improve natural light, first impressions and workplace morale. We clean internal partitions, office glass and external windows up to height using pure-water pole systems, with cherry-picker access arranged where needed. Frames, sills and entrance glass are included on every visit.",
     features: [
-      "Interior & exterior glazing",
-      "Pure-water pole reach-and-wash",
-      "High-level access on request",
-      "Frames, sills and entrance doors",
+      "Interior & Exterior Window Cleaning",
+      "Power Washing",
+      "Cladding Cleaning",
+      "Frames, Sills and Entrances",
+      "Painting",
+      "Gutters",
+      "Yard Upkeep",
+      "Dock / Bay Cleaning",
     ],
     image: "/images/pexels-windowcleaning.jpg",
     imageAlt:
@@ -72,11 +80,11 @@ export const SERVICES: Service[] = [
   },
   {
     slug: "grounds-maintenance",
-    title: "Grounds Maintenance",
+    title: "Grounds",
     short:
       "Grass cutting, strimming and tidy-ups to keep your site frontage sharp.",
     description:
-      "The outside of your unit is the first thing clients and staff see. Our grounds service covers grass cutting, edge strimming, weed control and litter clearance across car parks, verges and perimeters. Seasonal visits are scheduled so your site stays consistent all year round.",
+      "First impressions start outside. Our grounds maintenance service keeps your grounds neat, tidy and presentable year-round, with scheduled seasonal visits ensuring consistency whatever the season throws at your site.",
     features: [
       "Grass cutting & lawn upkeep",
       "Edge and verge strimming",
@@ -87,6 +95,7 @@ export const SERVICES: Service[] = [
     imageAlt:
       "Placeholder image of freshly cut grass and tidy grounds outside a commercial warehouse",
   },
+  
 ];
 
 export const VALUES = [
@@ -107,15 +116,15 @@ export const VALUES = [
 export const STEPS = [
   {
     title: "Site walkthrough",
-    body: "We visit your warehouse, understand your operation and agree on exactly what need you need and how often.",
+    body: "We visit your site, understand your operation and agree on exactly what you need and how often.",
   },
   {
-    title: "Fixed schedule",
-    body: "You get a recurring visit plan. Weekly, fortnightly or monthly at a fixed contract price with no surprises.",
+    title: "Schedule",
+    body: "We develop a recurring service plan at a fixed  price with no surprises.",
   },
   {
     title: "Premium service",
-    body: "Our team arrives on the agreed days and works through the site, every single time.",
+    body: "Our team arrives according to the schedule and carries out your personalised plan.",
   },
   {
     title: "Ongoing check-ins",

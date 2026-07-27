@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const DETAILS = [
   { label: "Phone", value: BUSINESS.phone, href: BUSINESS.phoneHref },
   { label: "Email", value: BUSINESS.email, href: BUSINESS.emailHref },
-  { label: "Hours", value: BUSINESS.hours },
+  { label: "Contact Hours", value: BUSINESS.hours },
   { label: "Address", value: BUSINESS.addressLines.join(", ") },
 ];
 

@@ -20,9 +20,9 @@ export const metadata: Metadata = {
 };
 
 const STATS = [
-  { value: "100%", label: "Contracted, scheduled visits" },
-  { value: "2+", label: "Team members, every visit" },
-  { value: "6am / 6pm", label: "Early starts or late nights around your operation" },
+  { value: "20+ Years", label: "keeping businesses audit complient" },
+  { value: "100%", label: "Service Guarentee" },
+  { value: "7 Days a Week", label: "Early starts, late nights, emergency callouts" },
 ];
 
 export default function HomePage() {
@@ -34,12 +34,9 @@ export default function HomePage() {
       highlight={HERO.highlight}
       subtitle={
         <>
-          We work closely with businesses of all sizes to deliver cleaning
-          solutions tailored to their specific needs. From warehouses and
-          logistics hubs to office units, retail spaces, and healthcare
-          facilities, we adapt our approach to suit each site.{" "}
+          As logistics site specialists, we deliver audit compliance, preventative maintenance, and commercial cleaning services tailored to spaces of all sizes. {" "}
           <span className="text-black font-semibold">
-            Floors, windows and grounds, handled.
+            From warehouses to office units, we adapt our approach to suit each site.
           </span>
         </>
       }
@@ -79,9 +76,9 @@ export default function HomePage() {
       <Section tone="dark" aria-labelledby="services-heading">
         <SectionHeading
           id="services-heading"
-          eyebrow="What we do"
-          title="Three services."
-          intro="Whether it’s audit compliance, preventative maintenance, or routine exterior cleaning, Capital Clean is trusted across Dublin’s commercial sector to keep workplaces clean, safe, and up to standard."
+          eyebrow=""
+          title="what we do."
+          intro="Whether it's inside, outside, once-off or routine Capital Clean is trusted across Dublin’s commercial sector to keep workplaces clean, safe, and up to standard."
         />
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((service) => (
@@ -90,12 +87,18 @@ export default function HomePage() {
         </div>
       </Section>
 
+      <CTASection
+        title="Have something else in mind?"
+        body="For individualised services, contact us."
+        primaryLabel="Get in touch"
+      />
+
       {/* How it works */}
       <Section aria-labelledby="how-heading">
         <SectionHeading
           id="how-heading"
           eyebrow="How it works"
-          title="Scheduled contract visits."
+          title="Scheduled  visits."
           intro="We're built around recurring contracts. You agree a scope and a schedule, then we handle the rest."
         />
         <ol className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">

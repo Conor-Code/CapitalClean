@@ -139,14 +139,14 @@ export function ContactForm() {
 
       <div>
         <label htmlFor="message" className={labelClass}>
-          Tell us about your site
+          Tell us about your needs
         </label>
         <textarea
           id="message"
           name="message"
           rows={5}
           required
-          placeholder="Size of the unit, what you need cleaning, and how often…"
+          placeholder=""
           className={inputClass}
         />
       </div>

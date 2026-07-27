@@ -93,7 +93,7 @@ export default function LocationsPage() {
       </Section>
 
       <CTASection
-        title="Is your site on our patch?"
+        title="Are you within our operating range?"
         body="Send us your postcode and we'll confirm coverage and scheduling within one working day."
         primaryLabel="Check coverage"
       />
