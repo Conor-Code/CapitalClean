@@ -20,6 +20,10 @@ const siteUrl = "https://www.capitalclean.ie";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  icons: {
+    icon: "/images/CCFAV.png",
+    apple: "/images/CCFAV.png",
+  },
   title: {
     default: "CapitalClean — Commercial Warehouse Cleaning & Maintenance",
     template: "%s | CapitalClean",
@@ -41,7 +45,7 @@ export const metadata: Metadata = {
     description:
       "Scheduled, contract-based commercial warehouse cleaning and grounds maintenance you can rely on.",
     url: siteUrl,
-    locale: "Ireland",
+    locale: "en_IE",
   },
   twitter: {
     card: "summary_large_image",

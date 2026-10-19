@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-navy: #ffffff;         /* deep slate navy — base background */
-  --color-navy-light: #003c6c;   /* subtle raised surfaces */
-  --color-navy-panel: #1b2f4a;   /* cards / panels */
-  --color-steel: #3a5170;        /* borders, dividers, muted UI */
-  --color-ash: #93a6c4;          /* secondary text */
+  --color-navy: #ffffff;         
+  --color-navy-light: #003c6c;   
+  --color-navy-panel: #1b2f4a;   
+  --color-steel: #3a5170;        
+  --color-ash: #93a6c4;         
   --color-bone: #0e1a2b; 
-  --color-black: #000000;        /* primary text — softened off-white */
-  --color-accent: #003c6c;       /* muted, professional blue */
-  --color-accent-dark: #003c6c;  /* hover / pressed states */
+  --color-black: #000000;        
+  --color-accent: #003c6c;       
+  --color-accent-dark: #003c6c;  
 
   --font-display: var(--font-archivo);
   --font-body: var(--font-barlow);

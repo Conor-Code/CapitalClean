@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { Section, SectionHeading } from "@/components/Section";
 import { ServiceCard } from "@/components/ServiceCard";
 import { CTASection } from "@/components/CTASection";
+import { LogoMarquee } from "@/components/LogoMarquee";
 import { HERO, SERVICES, STEPS, VALUES } from "@/lib/site";
 import Image from "next/image";
 
@@ -44,8 +45,8 @@ export default function HomePage() {
         <Image
           src={HERO.image}
           alt={HERO.imageAlt}
-          width={700}
-          height={700}
+          width={350}
+          height={350}
           priority
           className="rounded-xl object-cover"
         />
@@ -56,21 +57,7 @@ export default function HomePage() {
       ]}
     />
 
-      {/* Stats band */}
-      <section className="border-b border-steel/60 bg-navy-light">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-px px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8">
-          {STATS.map((stat) => (
-            <div key={stat.label} className="px-2 py-8 text-center sm:py-10">
-              <p className="text-3xl font-black text-white sm:text-4xl">
-                {stat.value}
-              </p>
-              <p className="mt-2 text-xs font-semibold uppercase tracking-wider text-white sm:text-sm">
-                {stat.label}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+      <LogoMarquee />
 
       {/* Services overview */}
       <Section tone="dark" aria-labelledby="services-heading">
@@ -130,7 +117,7 @@ export default function HomePage() {
               id="why-heading"
               eyebrow="Why CapitalClean"
               title="A team that takes it personally."
-              intro="CapitalClean is built on an outstanding reputaition for treating each job with respect and striving for perfection each time."
+              intro="CapitalClean is built on an outstanding reputation for treating each job with respect and striving for perfection each time."
             />
           </div>
           <ul className="space-y-6">

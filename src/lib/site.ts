@@ -8,7 +8,7 @@ export const NAV_LINKS = [
 
 export const BUSINESS = {
   name: "CapitalClean",
-  phone: "083 876 6955",
+  phone: "089 973 5681",
   phoneHref: "tel:+442031234567",
   email: "info@capitalclean.ie",
   emailHref: "mailto:hello@capitalclean.co.uk",
