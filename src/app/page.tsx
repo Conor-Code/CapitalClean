@@ -85,7 +85,7 @@ export default function HomePage() {
         <SectionHeading
           id="how-heading"
           eyebrow="How it works"
-          title="Scheduled  visits."
+          title="Scheduled visits."
           intro="We're built around recurring contracts. You agree a scope and a schedule, then we handle the rest."
         />
         <ol className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
