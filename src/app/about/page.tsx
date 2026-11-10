@@ -25,7 +25,7 @@ export default function AboutPage() {
         eyebrow="About CapitalClean"
         title="Standards that never slip."
         highlight=""
-        subtitle="We started CapitalClean because the logistics industry needs a partner who can keep their site at an aduit ready standard year round."
+        subtitle="We started CapitalClean because the logistics industry needs a partner who can keep their site at an audit-ready standard year round."
         size="sm"
       />
 

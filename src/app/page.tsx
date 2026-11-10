@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 const STATS = [
-  { value: "20+ Years", label: "keeping businesses audit complient" },
+  { value: "20+ Years", label: "keeping businesses audit compliant" },
   { value: "100%", label: "Service Guarentee" },
   { value: "7 Days a Week", label: "Early starts, late nights, emergency callouts" },
 ];

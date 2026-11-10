@@ -9,9 +9,9 @@ export const NAV_LINKS = [
 export const BUSINESS = {
   name: "CapitalClean",
   phone: "089 973 5681",
-  phoneHref: "tel:+442031234567",
+  phoneHref: "tel:+353899735681",
   email: "info@capitalclean.ie",
-  emailHref: "mailto:hello@capitalclean.co.uk",
+  emailHref: "mailto:info@capitalclean.ie",
   hours: "Mon–Fri, Call 9:00am – 5:00pm",
   addressLines: ["Lusk, Dublin"],
   tagline: "Logistic site specialists",
@@ -42,7 +42,7 @@ export const SERVICES: Service[] = [
     short:
       "Industrial scrubbing, sweeping and degreasing for warehouse and production floors.",
     description:
-      "We provide complete floor cleaning using industrial scrubber-dryers, along with care for carpets and hard flooring. Floor markings and lines are kept defined and visable, while barriers are inspected and repaired as needed. From signage and general housekeeping to painting and surface sanitising, we handle every detail to keep your site compliant, presentable, and safe.",
+      "We provide complete floor cleaning using industrial scrubber-dryers, along with care for carpets and hard flooring. Floor markings and lines are kept defined and visible, while barriers are inspected and repaired as needed. From signage and general housekeeping to painting and surface sanitising, we handle every detail to keep your site compliant, presentable, and safe.",
     features: [
       "Floor Cleaning",
       "Carpets / Hard Carpets",
@@ -120,7 +120,7 @@ export const STEPS = [
   },
   {
     title: "Schedule",
-    body: "We develop a recurring service plan at a fixed  price with no surprises.",
+    body: "We develop a recurring service plan at a fixed price with no surprises.",
   },
   {
     title: "Premium service",
