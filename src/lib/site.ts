@@ -131,3 +131,107 @@ export const STEPS = [
     body: "We communicate with you regularly and can flex the schedule as your site and seasons change.",
   },
 ];
+
+/* ---------- Residential ---------- */
+
+export const RESIDENTIAL_HERO = {
+  eyebrow: "Residential cleaning",
+  title: "Fresh outside,",
+  highlight: "every season.",
+  subtitle:
+    "A reliable, trusted team focused on keeping your residence in top shape. Windows, driveways, gutters, power washing and garden work.",
+  emphasis: "Good, fair prices and a finish you'll notice.",
+} as const;
+
+export type ResidentialService = {
+  slug: string;
+  title: string;
+  description: string;
+  features: string[];
+  image?: string; // file lives in public/images
+  imageAlt?: string;
+};
+
+export const RESIDENTIAL_SERVICES: ResidentialService[] = [
+  {
+    slug: "windows",
+    title: "Windows",
+    image: "/images/res-windows.jpg",
+    imageAlt: "Freshly cleaned windows on a Dublin home",
+    description:
+      "Clean windows make your whole home look brighter and better cared for. We leave glass and frames spotless, whether it's a one-off or a regular visit.",
+    features: [
+      "Streak-free glass, inside and out",
+      "Frames and sills wiped down",
+      "Conservatories and patio doors",
+      "One-off or regular visits",
+    ],
+  },
+  {
+    slug: "gutters",
+    title: "Gutters",
+    image: "/images/res-gutters.jpg",
+    imageAlt: "Gutters cleared of leaves and debris",
+    description:
+      "Blocked gutters can lead to leaks, damp and costly repairs. We clear them out thoroughly so water flows away from your home as it should.",
+    features: [
+      "Leaves and debris cleared",
+      "Downpipes checked and flushed",
+      "Annual or seasonal visits",
+      "Cracks and damage repaired",
+    ],
+  },
+  {
+    slug: "landscaping",
+    title: "Landscaping",
+    image: "/images/res-landscaping.jpg",
+    imageAlt: "Freshly power washed driveway and tidy garden",
+    description:
+      "From power washing driveways to tidying overgrown gardens, we bring your outdoor space back to its best and help keep it that way.",
+    features: [
+      "Driveway and patio power washing",
+      "Weeding and garden tidying",
+      "Grass cutting and strimming",
+      "Hedge and shrub trimming",
+    ],
+  },
+];
+
+export type BeforeAfter = {
+  label: string;
+  before?: string; // e.g. "/images/driveway-before.jpg"
+  after?: string;
+  alt?: string;
+};
+
+export const BEFORE_AFTER: BeforeAfter[] = [
+  {
+    label: "Pallet Clean up",
+    before: "/images/pallets-before.jpeg",
+    after: "/images/pallets-after.jpeg",
+    alt: "Pallet cleanup before and after",
+  },
+  {
+    label: "Front Garden Clean up",
+    before: "/images/garden-before.jpeg",
+    after: "/images/garden-after.jpeg",
+    alt: "Front garden before and after clean up",
+  },
+  {
+    label: "Bin Area Clean up",
+    before: "/images/cage-before.jpeg",
+    after: "/images/cage-after.jpeg",
+    alt: "Bin area before and after clean up",
+  },
+];
+
+export type GalleryItem = { src?: string; alt: string };
+
+export const GALLERY: GalleryItem[] = [
+  { src: "/images/back-garden.jpeg", alt: "back garden" },
+  { src: "/images/lawn-mowing.jpeg", alt: "lawn-mowing" },
+  { src: "/images/powerwash.jpeg", alt: "powerwash" },
+  { src: "/images/powerwash-2.jpeg", alt: "powerwash 2" },
+  { src: "/images/window-cleaning.jpeg", alt: "window cleaning" },
+  { src: "/images/front-garden.jpeg", alt: "front garden" },
+];

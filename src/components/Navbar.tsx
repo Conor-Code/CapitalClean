@@ -47,7 +47,13 @@ export function Navbar() {
           ))}
         </ul>
 
-        <div className="hidden md:block">
+        <div className="hidden items-center gap-3 md:flex">
+          <Link
+            href="/residential"
+            className="inline-flex items-center rounded-sm border border-accent px-4 py-2 text-sm font-bold uppercase tracking-wide text-accent transition-colors hover:bg-accent hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+          >
+            Residential
+          </Link>
           <Link
             href="/contact"
             className="inline-flex items-center rounded-sm bg-accent px-4 py-2 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-accent-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-navy focus-visible:ring-accent"
@@ -101,6 +107,15 @@ export function Navbar() {
               className="block rounded-sm bg-accent px-3 py-3 text-center text-base font-bold uppercase tracking-wide text-white transition-colors hover:bg-accent-dark"
             >
               Get a quote
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/residential"
+              onClick={() => setOpen(false)}
+              className="block rounded-sm border border-accent px-3 py-3 text-center text-base font-bold uppercase tracking-wide text-accent"
+            >
+              Residential
             </Link>
           </li>
         </ul>

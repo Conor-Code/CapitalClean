@@ -3,6 +3,7 @@ import { Archivo, Barlow } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { HideOnResidential } from "@/components/HideOnResidential";
 
 const archivo = Archivo({
   variable: "--font-archivo",
@@ -66,9 +67,13 @@ export default function RootLayout({
       className={`${archivo.variable} ${barlow.variable} h-full`}
     >
       <body className="min-h-full flex flex-col bg-navy text-bone">
-        <Navbar />
+        <HideOnResidential>
+          <Navbar />
+        </HideOnResidential>
         <main className="flex-1">{children}</main>
-        <Footer />
+        <HideOnResidential>
+          <Footer />
+        </HideOnResidential>
       </body>
     </html>
   );
