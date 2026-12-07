@@ -54,12 +54,6 @@ export function Navbar() {
           >
             Residential
           </Link>
-          <Link
-            href="/contact"
-            className="inline-flex items-center rounded-sm bg-accent px-4 py-2 text-sm font-bold uppercase tracking-wide text-white transition-colors hover:bg-accent-dark focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-navy focus-visible:ring-accent"
-          >
-            Get a quote
-          </Link>
         </div>
 
         {/* Mobile hamburger */}
